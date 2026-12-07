@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊猫视频91mxtv - 品牌高清视频内容官方网站</title>
+<meta name="description" content="熊猫视频91mxtv 是面向中文用户的高清视频内容品牌，提供多元短视频、专题纪录片与创作者节目，本站为熊猫视频91mxtv 官方信息与内容展示站点。">
+<meta name="keywords" content="熊猫视频91mxtv,熊猫视频,高清视频,短视频内容,视频专题,视频创作者">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://www.pandavideo91mxtv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "熊猫视频91mxtv",
+  "url": "https://www.pandavideo91mxtv.example/",
+  "description": "熊猫视频91mxtv 是面向中文用户的高清视频内容品牌，提供多元短视频、专题纪录片与创作者节目。",
+  "foundingDate": "2019-06-18",
+  "areaServed": "CN",
+  "knowsAbout": ["高清视频", "短视频内容", "专题纪录片", "创作者节目"],
+  "slogan": "看得清，也看得懂"
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#1f6f70;
+  --brand-3:#2f9e8f;
+  --accent:#e8a33d;
+  --bg:#f4f7f6;
+  --surface:#ffffff;
+  --ink:#14302f;
+  --muted:#5b7370;
+  --line:#d9e4e2;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(15,61,62,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-3);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.3;color:var(--brand);}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);margin:0 0 .5rem;}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .6rem;}
+h3{font-size:1.1rem;margin:0 0 .4rem;}
+p{margin:.6rem 0;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:700;color:var(--brand);font-size:1.05rem;}
+.brand .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;letter-spacing:.5px;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;}
+.main-nav a{color:var(--ink);font-size:.95rem;padding:.25rem .1rem;border-bottom:2px solid transparent;text-decoration:none;}
+.main-nav a:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);}
+.search-box button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-3);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--surface);
+  border-radius:10px;padding:.45rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand);
+}
+.search-feedback{font-size:.8rem;color:var(--brand-3);min-height:1.1em;padding-left:.4rem;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f3d3e 0%,#1f6f70 62%,#2f9e8f 100%);
+  color:#eaf5f3;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(232,163,61,.35),transparent 68%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p{color:#d6e9e6;max-width:34rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.26);
+  color:#eaf5f3;font-size:.82rem;padding:.25rem .7rem;border-radius:999px;
+}
+.btn{
+  display:inline-block;border-radius:999px;padding:.62rem 1.35rem;font-size:.95rem;
+  font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#3a2607;}
+.btn-primary:hover{background:#f0b455;color:#3a2607;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 20px rgba(0,0,0,.18);}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#eaf5f3;margin-left:.5rem;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+.hero-media img{border:1px solid rgba(255,255,255,.2);box-shadow:0 18px 40px rgba(0,0,0,.28);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;max-width:30rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.6rem .8rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.25rem;color:#fff;}
+.hero-stats span{font-size:.78rem;color:#c8dedb;}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.6rem;}
+.section-head p{color:var(--muted);}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--brand-3);font-weight:700;text-transform:uppercase;margin:0 0 .35rem;}
+.alt-bg{background:#eef4f2;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(15,61,62,.14);border-color:var(--brand-3);}
+.card img{aspect-ratio:16/10;object-fit:cover;margin-bottom:.85rem;}
+.card p{color:var(--muted);font-size:.94rem;}
+.card .meta{font-size:.8rem;color:var(--brand-3);font-weight:600;}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem;padding:0;list-style:none;}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.chip[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+
+/* Program list */
+.program{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.program .card{display:flex;flex-direction:column;}
+.program .card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.8rem;font-size:.85rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#8a5a10;}
+.like-btn.liked{background:#fdf1db;border-color:var(--accent);color:#8a5a10;font-weight:600;}
+.fav-btn{
+  border:none;background:transparent;cursor:pointer;font-size:1.05rem;color:#9db3b0;
+  padding:.1rem .2rem;line-height:1;transition:transform .18s,color .18s;
+}
+.fav-btn:hover{transform:scale(1.15);}
+.fav-btn[aria-pressed="true"]{color:var(--accent);}
+
+/* Steps / timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.timeline li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;}
+.timeline li::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  background:var(--brand-2);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.6rem;
+}
+.timeline li p{color:var(--muted);font-size:.9rem;margin:.2rem 0 0;}
+
+/* FAQ */
+.faq{max-width:52rem;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:.7rem;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:.9rem 1rem;font-size:.98rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-item button:hover{background:#f0f6f5;}
+.faq-item button .ind{transition:transform .22s;color:var(--brand-3);}
+.faq-item[open] button .ind,.faq-item.open button .ind{transform:rotate(45deg);}
+.faq-item .answer{display:none;padding:0 1rem 1rem;color:var(--muted);font-size:.94rem;}
+.faq-item.open .answer{display:block;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f3d3e,#1f6f70);
+  color:#eaf5f3;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfe4e1;margin:.4rem 0 0;}
+
+/* Footer */
+.site-footer{background:#0c2f30;color:#b8d2cf;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.6rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.35rem;}
+.site-footer a{color:#b8d2cf;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8fb0ad;}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#123f40;color:#eaf5f3;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 24px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand-2);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,61,62,.3);display:none;place-items:center;z-index:80;
+  transition:background .2s,transform .2s;
+}
+#toTop:hover{background:var(--brand-3);transform:translateY(-3px);}
+#toTop.show{display:grid;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.program{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-stats{max-width:none;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:7rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .search-box{display:none;}
+  .grid-3,.grid-2,.program,.timeline{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;text-align:left;}
+  .btn-ghost{margin-left:0;margin-top:.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="熊猫视频91mxtv 首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>熊猫视频91mxtv</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#programs">内容栏目</a></li>
+        <li><a href="#topics">专题策划</a></li>
+        <li><a href="#quality">画质体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索栏目或专题" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#a9d6cd;">高清视频内容品牌</p>
+        <h1 id="heroTitle">熊猫视频91mxtv</h1>
+        <p>熊猫视频91mxtv 以“看得清，也看得懂”为内容主张，围绕短视频、专题纪录片与创作者节目，构建一个节奏与现代生活同步的观看空间。我们关注画面质量，也关注内容背后的信息密度与情绪价值。</p>
+        <ul class="hero-tags">
+          <li>高清短视频</li>
+          <li>专题纪录片</li>
+          <li>创作者节目</li>
+          <li>城市生活观察</li>
+        </ul>
+        <a class="btn btn-primary" href="#programs">浏览栏目</a>
+        <a class="btn btn-ghost" href="#about">了解品牌</a>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>在架内容</span></div>
+          <div><b>86</b><span>合作创作者</span></div>
+          <div><b>4K</b><span>高码率画质</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70" alt="熊猫视频91mxtv 内容画面展示：夜间城市灯光与行走的人群" loading="eager" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">品牌介绍</p>
+        <h2 id="aboutTitle">我们是怎样做视频内容的</h2>
+        <p>熊猫视频91mxtv 从内容筛选、拍摄规范到上线节奏，都有一套完整的判断标准。我们希望每一段视频既有可看性，也经得起反复回看。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 拍摄现场：摄影机与灯光设备特写" loading="lazy" width="700" height="440">
+          <h3>内容源头把关</h3>
+          <p>团队在选题阶段就明确受众与信息点，避免画面热闹但内容空洞。每一条熊猫视频91mxtv 上架的短片，都经过题材、画质与版权三道基础核验。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 编辑团队在讨论专题剪辑方案" loading="lazy" width="700" height="440">
+          <h3>编辑与叙事</h3>
+          <p>剪辑节奏服务于内容本身。叙事类内容保留呼吸感，快节奏栏目强调信息密度，两种风格在熊猫视频91mxtv 的栏目结构中互为补充。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 画质检测画面：多屏监看与色彩校正" loading="lazy" width="700" height="440">
+          <h3>技术保障</h3>
+          <p>从编码参数到播放器自适应，熊猫视频91mxtv 会根据网络状态动态切换清晰度，尽量让观看过程平稳，减少卡顿与画面撕裂。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs with filter + like -->
+  <section id="programs" class="alt-bg" aria-labelledby="programsTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">内容栏目</p>
+        <h2 id="programsTitle">按兴趣找到你的下一段视频</h2>
+        <p>栏目按主题聚类，点击标签可快速筛选。喜欢某个栏目时，可以点一下爱心，数字会实时变化。</p>
+      </div>
+      <ul class="chips" id="filterChips" role="group" aria-label="栏目筛选">
+        <li><button class="chip" data-cat="all" aria-pressed="true">全部</button></li>
+        <li><button class="chip" data-cat="city" aria-pressed="false">城市生活</button></li>
+        <li><button class="chip" data-cat="tech" aria-pressed="false">科技观察</button></li>
+        <li><button class="chip" data-cat="nature" aria-pressed="false">自然纪录</button></li>
+        <li><button class="chip" data-cat="people" aria-pressed="false">人物故事</button></li>
+      </ul>
+      <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+      <div class="program" id="programGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 城市生活栏目：清晨街区与通勤人流" loading="lazy" width="700" height="440">
+          <span class="meta">城市生活 · 短视频</span>
+          <h3>清晨六点的街区</h3>
+          <p>记录一座城市醒来之前的半小时。从早餐铺灯光到第一班公交，熊猫视频91mxtv 用安静镜头呈现被忽略的城市细节。</p>
+          <div class="foot">
+            <button class="like-btn" data-count="128" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span class="num">128</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏《清晨六点的街区》">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="tech">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 科技观察栏目：电路板与芯片微距画面" loading="lazy" width="700" height="440">
+          <span class="meta">科技观察 · 专题</span>
+          <h3>一颗芯片的旅程</h3>
+          <p>从设计到封装，用通俗语言拆解复杂流程。这一专题是熊猫视频91mxtv 面向普通观众做的硬核内容尝试。</p>
+          <div class="foot">
+            <button class="like-btn" data-count="96" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span class="num">96</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏《一颗芯片的旅程》">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 自然纪录栏目：林间光线与绿色植被" loading="lazy" width="700" height="440">
+          <span class="meta">自然纪录 · 长片</span>
+          <h3>林线之上的四季</h3>
+          <p>用一年时间跟拍同一片山林的季节更替，画面以高码率呈现树叶与光线的细微变化，是熊猫视频91mxtv 画质展示的代表作。</p>
+          <div class="foot">
+            <button class="like-btn" data-count="214" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span class="num">214</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏《林线之上的四季》">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="people">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 人物故事栏目：几位创作者围坐交流" loading="lazy" width="700" height="440">
+          <span class="meta">人物故事 · 访谈</span>
+          <h3>做内容的人</h3>
+          <p>每期邀请一位创作者聊选题、镜头与坚持。熊猫视频91mxtv 希望把幕后经验分享给更多想认真做视频的人。</p>
+          <div class="foot">
+            <button class="like-btn" data-count="75" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span class="num">75</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏《做内容的人》">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 城市生活栏目：夜晚高楼与街道车流" loading="lazy" width="700" height="440">
+          <span class="meta">城市生活 · 短视频</span>
+          <h3>夜行路线笔记</h3>
+          <p>以步行视角穿过城市的夜间动线，收录街角声音与灯光变化，展现熊猫视频91mxtv 对生活流内容的处理方式。</p>
+          <div class="foot">
+            <button class="like-btn" data-count="143" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span class="num">143</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏《夜行路线笔记》">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="tech">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="熊猫视频91mxtv 科技观察栏目：多人协作的屏幕与键盘" loading="lazy" width="700" height="440">
+          <span class="meta">科技观察 · 访谈</span>
+          <h3>工具如何改变创作</h3>
+          <p>从拍摄器材到剪辑软件，讨论技术如何影响内容表达。熊猫视频91mxtv 用一集时间给出可操作的观察视角。</p>
+          <div class="foot">
+            <button class="like-btn" data-count="61" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span class="num">61</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏《工具如何改变创作》">☆</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">专题策划</p>
+        <h2 id="topicsTitle">正在进行的专题与观察</h2>
+        <p>专题是熊猫视频91mxtv 内容深度所在。我们围绕具体问题组织素材，让观看不止于看热闹。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="熊猫视频91mxtv 自然专题：晨雾中的山林与远山" loading="lazy" width="800" height="500">
+          <span class="meta">自然专题 · 更新中</span>
+          <h3>城市边缘的自然</h3>
+          <p>城市扩张之后，自然并没有消失，而是换了位置。熊猫视频91mxtv 走访城郊湿地、河道与荒地，记录植物与鸟类的生存策略。专题以季节为线索，呈现环境变化对日常生活的实际影响。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="熊猫视频91mxtv 人物专题：录音室内的设备与人影" loading="lazy" width="800" height="500">
+          <span class="meta">人物专题 · 更新中</span>
+          <h3>夜班工作者的一天</h3>
+          <p>从便利店值班员到夜间广播主持人，熊猫视频91mxtv 用微型纪录片记录城市昼夜交替时的劳动状态。专题不煽情，只把时间与工作节奏如实呈现，很多观众反馈看过之后对夜间服务者多了理解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality / Experience -->
+  <section id="quality" class="alt-bg" aria-labelledby="qualityTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">画质体验</p>
+        <h2 id="qualityTitle">看视频这件事，细节决定体验</h2>
+        <p>熊猫视频91mxtv 在播放技术上的选择，都以稳定与清晰为先。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>自适应码率</h3>
+          <p>根据实时带宽调整清晰度，弱网环境下优先生成连贯画面，避免反复缓冲打断观看。</p>
+        </li>
+        <li>
+          <h3>色彩与对比</h3>
+          <p>在编码前进行基础色彩校正，保留肤色与自然环境的真实感，不让滤镜过重掩盖细节。</p>
+        </li>
+        <li>
+          <h3>声音还原</h3>
+          <p>对白与环境声分轨处理，访谈类内容提高人声清晰度，纪录类内容保留空间感。</p>
+        </li>
+        <li>
+          <h3>跨端一致</h3>
+          <p>手机、平板与桌面端的版面与播放控件保持一致逻辑，切换设备后不需要重新适应。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faqTitle">关于熊猫视频91mxtv 的疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">熊猫视频91mxtv 的内容更新频率如何？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="answer"><p>常规栏目保持每周更新，专题类内容周期更长，通常在两到四周完成一轮播出。平台会在栏目页标注内容状态，避免观众反复刷新等待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">为什么不同网络下画质会变化？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="answer"><p>播放器会持续检测网络状况，在带宽不足时自动降低分辨率以保证连贯播放。网络恢复后会回到更高清晰度，不需要手动切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何推荐好的选题给熊猫视频91mxtv？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="answer"><p>可以通过联系我们页面提供的渠道提交选题线索，说明内容方向、可拍摄条件与预期受众，编辑团队会在一周内给出初步反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">内容是否适合家庭一起观看？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="answer"><p>自然纪录、人物故事与城市生活栏目整体适合家庭观看。部分专题包含较强信息密度，我们会在内容页给出简短提示，方便提前了解。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <p class="eyebrow" style="color:#a9d6cd;">保持联系</p>
+          <h2 id="contactTitle">和熊猫视频91mxtv 一起看更清楚的世界</h2>
+          <p>无论是选题建议、合作咨询还是内容反馈，都欢迎与我们沟通。你的每一条留言，都会进入编辑团队的日常讨论。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本站链接</button>
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>熊猫视频91mxtv</h3>
+        <p style="font-size:.9rem;">高清视频内容品牌，专注短视频、专题纪录片与创作者节目，以稳定画质与清晰叙事连接观众与内容。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#programs">内容栏目</a></li>
+          <li><a href="#topics">专题策划</a></li>
+          <li><a href="#quality">画质体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目方向</h3>
+        <ul>
+          <li><a href="#programs">城市生活短视频</a></li>
+          <li><a href="#programs">科技观察专题</a></li>
+          <li><a href="#programs">自然纪录片</a></li>
+          <li><a href="#programs">人物访谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>合作邮箱：hello@pandavideo91mxtv.example</li>
+          <li>内容反馈：feedback@pandavideo91mxtv.example</li>
+          <li><a href="#contact">在线提交建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 熊猫视频91mxtv 内容品牌</span>
+      <span>本页为品牌信息展示页，内容示例用于说明。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#programGrid .card');
+  var feedback = document.getElementById('searchFeedback');
+  function applyFilter(cat, label){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    feedback.textContent = '当前显示 ' + visible + ' 个栏目' + (label && cat !== 'all' ? '：' + label : '');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-cat'), chip.textContent.trim());
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      applyFilter('all','');
+      showToast('请输入关键词，例如：城市、科技、自然');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    feedback.textContent = '“' + searchInput.value.trim() + '” 匹配到 ' + visible + ' 个栏目';
+    showToast(visible > 0 ? '已筛选出 ' + visible + ' 个相关栏目' : '没有匹配栏目，试试其他关键词');
+    if(visible === 0){
+      cards.forEach(function(c){ c.style.display = ''; });
+      feedback.textContent = '未找到匹配，已恢复全部栏目';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        count -= 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      }else{
+        count += 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('已加入喜欢');
+      }
+      btn.setAttribute('data-count', count);
+      numEl.textContent = count;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆' : '★';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿通道已开启：请将选题说明发送至 hello@pandavideo91mxtv.example');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
